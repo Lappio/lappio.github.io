@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-28T01:00:11.132Z",
+  "generatedAt": "2026-12-29T01:07:12.100Z",
   "range": {
     "start": "2026-04-21",
     "end": "2026-12-28"
   },
   "totals": {
-    "tokens": 1761802710,
-    "requests": 16474,
-    "cost": 619.24,
-    "newInputTokens": 71156798,
-    "outputTokens": 12604739,
-    "cacheReadTokens": 1670843782,
+    "tokens": 1781832170,
+    "requests": 16700,
+    "cost": 627.86,
+    "newInputTokens": 71558292,
+    "outputTokens": 12651009,
+    "cacheReadTokens": 1690425478,
     "cacheCreationTokens": 7197391,
-    "cacheHitRate": 0.9552056483605422
+    "cacheHitRate": 0.9554846701196589
   },
   "days": {
     "2026-04-21": {
@@ -592,10 +592,10 @@
       "newInputTokens": 985786
     },
     "2026-12-28": {
-      "tokens": 35332552,
-      "requests": 267,
-      "cost": 21.727172,
-      "newInputTokens": 575922
+      "tokens": 55362012,
+      "requests": 493,
+      "cost": 30.340125,
+      "newInputTokens": 977416
     }
   }
 }
